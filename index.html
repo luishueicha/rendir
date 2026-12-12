@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rendir: soporte</title>
+<style>
+  :root { --fondo:#1D4B3A; --ficha:#EFF2F1; --acento:#2F6B4F; --tinta:#081510; --suave:#707774; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0E1418; --ficha:#050E0A; --acento:#729A87; --tinta:#E8EEF2; --suave:#9AAAB8; } }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width:680px; margin:32px auto; padding:0 16px; }
+  .ficha { background:var(--ficha); border-radius:10px; padding:24px 24px 32px; }
+  h1 { font:600 28px/1.2 -apple-system, system-ui, sans-serif; margin:0 0 12px; padding-bottom:12px; border-bottom:2px solid var(--acento); letter-spacing:-.02em; }
+  h2 { font:600 19px/1.3 -apple-system, system-ui, sans-serif; margin:28px 0 6px; }
+  p, li { margin:0 0 10px; }
+  .meta { color:var(--suave); font-size:15px; }
+  a { color:var(--acento); }
+</style>
+</head>
+<body>
+<main>
+<div class="ficha">
+<h1>Rendir</h1>
+<p>Saca una foto a la boleta y ten la rendición del mes en un PDF. Tus boletas no salen de tu iPhone.</p>
+<h2>Soporte</h2>
+<p>Si tienes un problema o una sugerencia, escribe en <a href="https://github.com/luishueicha/rendir/issues">github.com/luishueicha/rendir/issues</a>. Indica el modelo de iPhone y la versión de iOS.</p>
+<h2>¿Reemplaza a mi contador?</h2>
+<p>No. Rendir ordena tus gastos y te entrega un PDF y un CSV para que se los pases a tu contador. No declara impuestos, no calcula tu renta y no reemplaza asesoría tributaria. El informe lo dice.</p>
+<h2>¿El IVA que muestra es el que puedo usar?</h2>
+<p>Rendir muestra el IVA que viene impreso en el documento. Si no viene impreso, lo calcula como total × 19/119 y lo marca como calculado, no como leído. Es informativo: si lo vas a usar como crédito fiscal, lo confirma tu contador.</p>
+<h2>¿Qué pasa si la boleta está arrugada o borrosa?</h2>
+<p>Puede leer mal o no leer. Por eso todo el texto queda visible y editable, el monto se puede escribir a mano, y nunca se guarda un gasto en cero. Si detecta un gasto parecido ya guardado, te avisa antes.</p>
+<h2>¿Puedo separar los gastos por obra?</h2>
+<p>Sí. Cada gasto se asigna a un proyecto y la rendición se genera por proyecto y por mes.</p>
+<h2>¿Cuál es el límite del plan gratis?</h2>
+<p>15 gastos al mes y un proyecto, exportando el CSV del mes en curso. Pro quita el límite, permite proyectos ilimitados, PDF con tu logo y cualquier mes.</p>
+<h2>Suscripción</h2>
+<p>Rendir Pro se gestiona con Apple. Para cancelar: Ajustes > tu nombre > Suscripciones. Para recuperar una compra: Rendir > Ajustes > Restaurar compras.</p>
+<h2>Privacidad</h2>
+<p><a href="privacidad/">Política de privacidad</a></p>
+</div>
+</main>
+</body>
+</html>
